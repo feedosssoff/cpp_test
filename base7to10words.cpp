@@ -8,11 +8,10 @@ bool notation(string &w) {
         if (c < '0' || c > '6') return false;
         val = val * 7 + (c - '0');
     }
-    string dec = to_string(val);
-    if (dec == w) return false;
-    w = dec;
+    w = to_string(val);
     return true;
 }
+
 
 int transform(string &s) {
     int cnt = 0;
